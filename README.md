@@ -38,8 +38,8 @@ python tests/run_tests.py
 
 Set `CXX` to choose another compatible compiler, for example `CXX=clang++ python tests/run_tests.py`.
 
-The tests cover dial wraparound, exact zero landings and full revolutions; deterministic generated rotations checked against a click-by-click reference simulation; repeated-number examples; and agreement between the direct and optimized Day 2 part-one implementations across decimal boundaries.
+The tests cover dial wraparound, exact zero landings and full revolutions; deterministic generated rotations checked against a click-by-click reference simulation; repeated-number examples; agreement between the direct and optimized Day 2 part-one implementations across decimal boundaries; and trailing line-ending handling in the 2026 input helper.
 
-GitHub Actions compiles and runs these tests on pushes and pull requests. This suite covers selected 2025 solutions, not every historical puzzle file.
+GitHub Actions compiles and runs these tests on pushes and pull requests. This suite covers selected 2025 solutions and the 2026 input helper, not every historical puzzle file.
 
 Puzzle descriptions and personal inputs are available from [Advent of Code](https://adventofcode.com/).
