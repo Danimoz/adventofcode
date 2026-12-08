@@ -40,8 +40,7 @@ std::string sortInput(const std::string &input)
   }
 
   std::string sortedInput;
-  for (int i = 0; i < 6; ++i)
-  {
+  for (int i = 0; i < 6; ++i) {
     sortedInput.append(counter[items[i]], items[i]);
   }
 
@@ -52,12 +51,13 @@ int main()
 {
   auto input = readFileIntoString("input.txt");
   std::unordered_map<char, int> distanceMap = {
-      {'r', 1},
-      {'o', 2},
-      {'y', 3},
-      {'g', 4},
-      {'b', 5},
-      {'v', 6}};
+    {'r', 1},
+    {'o', 2},
+    {'y', 3},
+    {'g', 4},
+    {'b', 5},
+    {'v', 6}
+  };
 
   auto p1 = calculateDistance(input, distanceMap);
   auto sortedInput = sortInput(input);

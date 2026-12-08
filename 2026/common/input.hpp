@@ -40,3 +40,20 @@ inline std::string readFileIntoString(const std::string &filename)
   }
   return result;
 }
+
+inline std::vector<std::string> splitString(const std::string_view &str, const std::string &delimiter){
+  std::vector<std::string> tokens;
+  size_t start = 0;
+
+  while (true){
+    size_t pos = str.find(delimiter, start);
+    if (pos == std::string_view::npos){
+      tokens.emplace_back(str.substr(start));
+      break;
+    }
+    tokens.emplace_back(str.substr(start, pos - start));
+    start = pos + delimiter.length();
+  }
+
+  return tokens;
+}
